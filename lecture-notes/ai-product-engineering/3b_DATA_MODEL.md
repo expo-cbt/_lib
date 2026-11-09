@@ -112,6 +112,8 @@ erDiagram
         datetime exam_time
         %% draft | published
         ExamStatus status
+        %% public | private
+        Visibility visibility
         uuid uuid
     }
 
