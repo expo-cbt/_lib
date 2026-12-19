@@ -118,12 +118,7 @@ erDiagram
         text description
         blob diagram_url
         string answer
-        string option_a
-        string option_b
-        string option_c
-        string option_d
-        string option_e
-        string option_f
+        string options
         uuid uuid
     }
 
