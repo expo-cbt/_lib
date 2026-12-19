@@ -104,7 +104,7 @@ erDiagram
         float pass_mark_percentage
         boolean randomize
         %% use_screenshare | use_camera | use_microphone | use_location
-        Proctor proctor
+        Proctor proctor_flags
         %% draft | published
         ExamStatus status
         %% public | private
