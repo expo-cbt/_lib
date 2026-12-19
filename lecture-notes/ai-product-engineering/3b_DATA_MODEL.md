@@ -30,7 +30,7 @@
 | ----------------- | ------------------------------------------------- |
 | User              | User auth and account info                        |
 | UserRole          | Users assigned to roles                           |
-| Resource / Policy | Permitted resource endpoints                      |
+| Entity  | Permitted resource endpoints                      |
 | Role              | User types: `admin`, `examiner`, `candidate`      |
 | Permission        | Permitted resource, actions, and scope (optional) |
 | RolePermission    | Permissions assigned to roles                     |
@@ -63,9 +63,6 @@ erDiagram
         uuid created_by
         uuid updated_by
         uuid deleted_by
-        string created_why
-        string updated_why
-        string deleted_why
     }
 
     USER {
@@ -100,16 +97,14 @@ erDiagram
         string title
         text description
         text instructions
-        int duration
-        int questions
-        float pass_mark
-        boolean randomize
-        boolean use_screenshare
-        boolean use_camera
-        boolean use_microphone
-        boolean use_location
         datetime exam_date
         datetime exam_time
+        int duration
+        int total_questions
+        float pass_mark_percentage
+        boolean randomize
+        %% use_screenshare | use_camera | use_microphone | use_location
+        Proctor proctor
         %% draft | published
         ExamStatus status
         %% public | private
