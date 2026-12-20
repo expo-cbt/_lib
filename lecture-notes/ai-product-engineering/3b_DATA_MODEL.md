@@ -117,15 +117,15 @@ erDiagram
         text title
         text description
         blob diagram_url
-        string answer
         string options
+        string correct_option
         uuid uuid
     }
 
     ANSWER {
         uuid user_uuid FK
         uuid question_uuid FK
-        string answer
+        string selected_option
         uuid uuid
     }
 
